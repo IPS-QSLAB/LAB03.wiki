@@ -1,5 +1,3 @@
-## Sudoku 1
-
 ### Easy
 
 
