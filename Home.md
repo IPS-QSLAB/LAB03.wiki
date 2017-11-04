@@ -4,7 +4,7 @@
 ***
 
 
-* [[Grupo 0 - Exemplo|Grupo N]]
+* [[Grupo N - Exemplo|Grupo N]]
 * [[Grupo 1]]
 * [[Grupo 2]]
 * [[Grupo 3]]
