@@ -5,6 +5,6 @@
 
 
 
-[[Puzzle anterior|Grupo 0 - Sudoku 2]]
+[[Puzzle anterior|Sudoku 2 (Grupo N)]]
 
-[[Puzzle seguinte|Grupo 0 - Sudoku 4]]
+[[Puzzle seguinte|Sudoku 4 (Grupo N)]]
