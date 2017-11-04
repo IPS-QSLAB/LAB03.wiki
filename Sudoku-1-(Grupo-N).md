@@ -7,4 +7,4 @@
 
 
 
-[[Puzzle seguinte|Sudoku 2 (Grupo 0)]]
+[[Puzzle seguinte|Sudoku 2 (Grupo N)]]
