@@ -5,6 +5,6 @@
 
 
 
-[[Puzzle anterior|Sudoku 1]]
+[[Puzzle anterior|Sudoku 1 (Grupo 0)]]
 
-[[Puzzle seguinte|Sudoku 3]]
+[[Puzzle seguinte|Sudoku 3 (Grupo 0)]]
