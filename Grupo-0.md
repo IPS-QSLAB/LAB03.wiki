@@ -5,4 +5,5 @@
 
 
 * [[Sudoku 1|Sudoku 1]]
-* [Sudoku 1](https://github.com/noferro/Sudoku/wiki/Sudoku-1)
+* [[Sudoku 2|Sudoku 1]]
+* [[Sudoku 3|Sudoku 1]]
