@@ -5,6 +5,6 @@
 
 ***
 
-![Sudoku](https://github.com/IPS-QSLAB/LAB03/blob/master/Imagens/Grupo_6_sudoku_1.png)
+![Sudoku](https://github.com/IPS-QSLAB/LAB03/blob/master/Imagens/Grupo_06_sudoku_1.png)
 
 [[Puzzle seguinte|Sudoku 2 (Grupo 6)]]
