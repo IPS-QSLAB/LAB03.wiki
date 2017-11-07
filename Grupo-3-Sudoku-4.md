@@ -7,4 +7,4 @@
 
 ![Sudoku](https://github.com/IPS-QSLAB/LAB03/blob/master/Imagens/Grupo_03_sudoku_4.png)
 
-[[Puzzle anterior|Sudoku 3 (Grupo 3)]]
+[[Puzzle anterior|Grupo-3-Sudoku-3]]
