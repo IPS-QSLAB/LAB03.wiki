@@ -1,3 +1,10 @@
-![Sudoku 4](https://github.com/IPS-QSLAB/LAB03/raw/master/Imagens/Grupo_N_sudoku_4.png)
 
-[Puzzle Anterior](https://github.com/IPS-QSLAB/LAB03/wiki/Grupo-3-Sudoku-3)
+***
+### Component - Grupo 3
+### Severity - Trivial
+
+***
+
+![Sudoku](https://github.com/IPS-QSLAB/LAB03/blob/master/Imagens/Grupo_N_sudoku_4.png)
+
+[[Puzzle anterior|Sudoku 3 (Grupo 3)]]
