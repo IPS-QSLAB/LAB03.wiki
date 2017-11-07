@@ -1,0 +1,1 @@
+[Puzzle Seguinte](https://github.com/IPS-QSLAB/LAB03/wiki/Sudoku-4-(Grupo-3))
