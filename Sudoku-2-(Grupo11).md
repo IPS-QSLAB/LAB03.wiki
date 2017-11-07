@@ -1,7 +1,7 @@
 
 ***
 ### Component - Grupo 11
-### Severity - Critical
+### Severity - Major
 
 ***
 ![Sudoku](https://github.com/IPS-QSLAB/LAB03/blob/master/Imagens/Grupo_01_sudoku_2.png)
