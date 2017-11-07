@@ -1,6 +1,6 @@
 
 ***
-### Component - Grupo N
+### Component - Grupo 9
 ### Severity - Major
 
 ***
