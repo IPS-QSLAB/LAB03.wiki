@@ -1,6 +1,6 @@
 
 ***
-#  Grupo 2 - Exemplo
+#  Grupo 2
 ***
 
 
