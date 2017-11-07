@@ -1,7 +1,7 @@
 
 ***
 ### Component - Grupo N
-#### Severity - Trivial
+### Severity - Trivial
 
 ***
 
