@@ -10,7 +10,7 @@
 * [[Grupo 3]]
 * [[Grupo 4]]
 * [[Grupo 5]]
-* [[Grupo 6]]
+* [[Grupo 6 - |Grupo 6]]
 * [[Grupo 7]]
 * [[Grupo 8]]
 * [[Grupo 9]]
