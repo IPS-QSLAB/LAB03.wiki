@@ -1,5 +1,5 @@
 ***
-### Component - Grupo N
+### Component - Grupo 3
 ### Severity - Major
 
 ***
