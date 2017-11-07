@@ -1,6 +1,6 @@
 
 ***
-### Component - Grupo 9
+### Component - Grupo N
 #### Severity - Trivial
 
 ***
